@@ -1,0 +1,10 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
+
+[project]
+name = "rider-compliance-vault"
+version = "0.1.0"
+description = "Task 5/5 data security and compliance module for the rider-recruitment agent platform (contract v1)"
+requires-python = ">=3.12"
